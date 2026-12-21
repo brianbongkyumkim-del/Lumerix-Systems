@@ -1,0 +1,6 @@
+{
+  "name": "LUMERIX",
+  "description": "하이테크 AI·전파 시험 보안 통합 플랫폼 — ㈜루메릭스(www.lumerix.systems) 공식 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
